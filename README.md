@@ -1,12 +1,13 @@
 # Anka Derslik
 
-Bolu Anka Derslik bursluluk deneme sınavının öğrenci kayıt sitesi. 9, 10 ve 11. sınıflar için başvuru alır.
+Bolu Anka Derslik 2027 bursluluk sınavının öğrenci ön başvuru sitesi. 9, 10 ve 11. sınıflar için 9–10 Ocak 2027 tarihlerinde yapılacak üç oturuma başvuru alır.
 
 ## Kullanım
 
 - Öğrenciler ana sayfadan başvurur. Ad, soyad, T.C. kimlik numarası, sınıf, öğrenci telefonu ve veli telefonu zorunludur.
 - Yönetici, **Yönetim Girişi** bağlantısından kurumsal kullanıcı adı ve şifresiyle oturum açar. Liste tüm başvuruları sayfalı gösterir. **Excel olarak indir** tüm kayıtları gerçek bir XLSX dosyasında verir. T.C. kimlik numarası tabloda maskelenir, yetkili Excel çıktısında tam yazılır.
 - Eski formdan gelen kayıtların ortak iletişim telefonu korunur. Bu kayıtlarda toplanmamış alanlar Excel'de boş görünür.
+- Site; derece burslarını, tüm katılımcılara sağlanan %10 eğitim bursunu, oturum saatlerini, son başvuru tarihini, sonuç tarihini ve kurum iletişim bilgilerini gösterir.
 
 ## Vercel yayını
 

@@ -33,7 +33,7 @@ export default function AdminPortal() {
     const form=new FormData(e.currentTarget);
     void changeSession({username:String(form.get("username")??""),password:String(form.get("password")??"")});
   }
-  return <><header><div className="wrap headerInner"><a className="brand" href="/"><img src="/favicon.svg" alt="" width="43" height="43"/><span>anka<span className="lightBrand">derslik</span></span></a>
+  return <><header><div className="wrap headerInner"><a className="brand brandOfficial" href="/" aria-label="Anka Derslik ana sayfası"><img src="/anka-derslik-logo.jpeg" alt="" width="58" height="58"/><span>ANKA <small>DERSLİK</small></span></a>
     {access==="admin"&&<button className="navApply" disabled={busy} onClick={()=>changeSession({action:"logout"})}>Çıkış yap</button>}</div></header>
     <main className="wrap adminMain">{access==="loading"?<p role="status">Oturum kontrol ediliyor…</p>:access==="admin"?<>{error&&<p role="alert">{error}</p>}<Records/></>:
     <section className="card adminLogin"><span className="iconBox"><LockKeyhole/></span><h1>Yönetim girişi</h1>

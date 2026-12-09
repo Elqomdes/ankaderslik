@@ -2,3 +2,81 @@
 .submit:disabled{cursor:not-allowed}.submit:disabled:hover{background:#312a49}@media(max-width:520px){.phoneFields{grid-template-columns:1fr;gap:20px}}
 .adminMain{padding-block:32px}.adminMain h1{font-size:clamp(1.6rem,4vw,2.1rem);margin:0}.adminLogin{max-width:520px;margin:5vh auto;display:grid;justify-items:start;gap:20px;padding:32px}.adminLogin p,.records p{color:var(--muted);line-height:1.6}.adminLogin p{margin:0}.backLink{font-size:.9rem;text-decoration:underline}.recordsHead,.pager{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.recordsHead{padding-bottom:15px;border-bottom:1px solid var(--line)}.tableScroll{overflow-x:auto}.records table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:.92rem}.records th,.records td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}.records th{background:#f1eef7}.pager{justify-content:center;margin-top:18px}.pager button:disabled{opacity:.45;cursor:default}
 .adminLoginForm{width:100%}.adminLoginForm .error{color:#9c263f}
+
+/* 2027 sınavı ve resmî Anka Derslik marka görünümü */
+:root{--ink:#242429;--muted:#67676f;--violet:#68686f;--line:#e3e1dc;--mint:#ffc21c;--surface:#f7f7f5;--brand-gold:#fbbb00;--brand-dark:#171719;--brand-gray:#606067}
+header{border-bottom-color:#e7e4dc}
+.headerInner{min-height:92px}
+.brandOfficial{gap:12px;letter-spacing:0;color:var(--brand-dark)}
+.brandOfficial img{width:60px;height:60px;object-fit:cover;border-radius:14px}
+.brandOfficial>span{display:flex;flex-direction:column;font-size:1.35rem;line-height:.95;letter-spacing:.04em;font-weight:900;color:var(--brand-gold)}
+.brandOfficial small{font-size:.68rem;letter-spacing:.16em;color:var(--brand-gray);font-weight:800;margin-top:8px}
+.navApply,.submit{background:var(--brand-dark)}
+.navApply:hover,.submit:hover{background:#39393d}
+.navLink:hover,.faqLink:hover{color:#9a6a00}
+.brandHero{background:linear-gradient(112deg,#111113 0%,#252529 70%,#4a4a50 100%);min-height:420px}
+.brandHero .gridArt{background-image:linear-gradient(90deg,#fff1 1px,transparent 1px),linear-gradient(#fff1 1px,transparent 1px)}
+.brandHero .heroCopy{width:60%}
+.brandHero h1 span{color:var(--brand-gold)}
+.brandHero .heroLabel{color:#ffe9a5;background:#fbbb0017;border-color:#fbbb0055}
+.brandHero .liveDot{background:var(--brand-gold)}
+.heroActions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.heroApply{background:var(--brand-gold);color:#171719}
+.heroApply:hover{background:#ffd24b}
+.deadlinePill{display:inline-flex;align-items:center;gap:5px;padding:11px 14px;border:1px solid #fff3;border-radius:9px;color:#eee;font-size:.92rem}
+.deadlinePill strong{color:#ffd35a}
+.logoStage{position:absolute;right:5%;top:50%;transform:translateY(-50%);width:32%;max-width:320px;aspect-ratio:1;background:#fff;border-radius:24px;display:grid;place-items:center;overflow:hidden;box-shadow:0 22px 45px #0005}
+.logoStage img{width:100%;height:100%;object-fit:cover}
+.eyebrow{display:block;font-size:.72rem;letter-spacing:.12em;font-weight:800;color:#9a6a00;margin-bottom:5px}
+.examHighlights{display:grid;grid-template-columns:minmax(210px,.8fr) 2fr;gap:28px;align-items:center;margin:26px 0;padding:28px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.sectionIntro h2,.scheduleHeading h2{font-size:clamp(1.7rem,3vw,2.35rem);margin:0}
+.sectionIntro p{color:var(--muted);line-height:1.55;margin:8px 0 0}
+.scholarshipGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.scholarship{min-height:145px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#29292d;color:#fff;border-radius:14px;padding:17px 10px}
+.scholarship svg{width:22px;color:var(--brand-gold);margin-bottom:6px}
+.scholarship strong{font-size:clamp(1.75rem,3vw,2.5rem);color:var(--brand-gold)}
+.scholarship span{font-size:.84rem;color:#dedee1;margin-top:4px}
+.scholarship.featured{background:var(--brand-gold);color:#171719}
+.scholarship.featured strong,.scholarship.featured svg{color:#171719}
+.scholarship.featured span{color:#38383b;font-weight:700}
+.scheduleSection{margin:0 0 26px;background:#26262a;color:#fff;border-radius:18px;padding:27px 30px}
+.scheduleHeading{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.scheduleHeading>svg{color:var(--brand-gold);width:34px;height:34px}
+.scheduleHeading .eyebrow{color:#ffd76c}
+.sessionGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.sessionCard{display:grid;gap:4px;background:#39393e;border:1px solid #fff1;border-radius:13px;padding:17px}
+.sessionCard>span{color:#ffce4a;font-size:.82rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.sessionCard strong{font-size:2rem}
+.sessionCard small{font-size:.9rem;color:#d2d2d6}
+.examNotice{display:flex;align-items:center;gap:12px;margin-top:17px;padding-top:17px;border-top:1px solid #ffffff22}
+.examNotice svg{color:var(--brand-gold);flex-shrink:0}
+.examNotice p{margin:0;color:#e7e7e9;line-height:1.55}
+.examNotice strong{color:#ffd15b}
+.iconBox{background:#fff2c8;color:#9a6a00}
+.infoCard{background:#f5f4f0}
+.gradeChoices .selected{background:#fff7dc;border-color:#d19b00}
+.selected .radioMark{background:var(--brand-gold);border-color:#bc8800;box-shadow:inset 0 0 0 3px #fff7dc}
+.success>svg{color:#a67600}
+.footerContact{display:flex;flex-direction:column;align-items:flex-end;gap:7px;text-align:right;line-height:1.4}
+.footerContact a{display:flex;align-items:center;gap:6px;color:#3b3b40;font-weight:700}
+@media(max-width:800px){
+  .brandHero .heroCopy{width:62%}
+  .logoStage{right:3%;width:31%}
+  .examHighlights{grid-template-columns:1fr}
+}
+@media(max-width:650px){
+  .headerInner{min-height:72px}
+  .brandOfficial img{width:48px;height:48px;border-radius:11px}
+  .brandOfficial>span{font-size:1rem}.brandOfficial small{font-size:.55rem;margin-top:6px}
+  .brandHero{padding-bottom:0}
+  .brandHero .heroCopy{width:100%;padding-bottom:24px}
+  .logoStage{position:relative;right:auto;top:auto;transform:none;width:68%;max-width:230px;margin:-2px auto 24px}
+  .examHighlights{padding:22px 18px}
+  .scholarshipGrid{grid-template-columns:repeat(2,1fr)}
+  .scholarship{min-height:125px}
+  .scheduleSection{padding:23px 19px}
+  .sessionGrid{grid-template-columns:1fr}
+  .sessionCard{grid-template-columns:1fr auto;align-items:center}
+  .sessionCard small{grid-column:1/-1}
+  .footerContact{max-width:180px;font-size:.76rem}
+}
