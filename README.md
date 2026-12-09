@@ -8,7 +8,20 @@ Bolu Anka Derslik bursluluk deneme sınavının öğrenci kayıt sitesi. 9, 10 v
 - Yönetici, **Yönetim Girişi** bağlantısından ChatGPT hesabıyla oturum açar. Liste tüm başvuruları sayfalı gösterir. **Excel olarak indir** tüm kayıtları gerçek bir XLSX dosyasında verir. T.C. kimlik numarası tabloda maskelenir, yetkili Excel çıktısında tam yazılır.
 - Eski formdan gelen kayıtların ortak iletişim telefonu korunur. Bu kayıtlarda toplanmamış alanlar Excel'de boş görünür.
 
-## Çalıştırma
+## Vercel yayını
+
+Vercel projesini bu deponun kök dizinine ve `main` dalına bağlayın. Depodaki `vercel.json` Vite derlemesini ve `dist/vercel` çıktı dizinini seçer. Bu yayına özel ortam değişkeni gerekmez.
+
+Vercel öğrenci formunu kendi alan adında sunar. Formun `POST /api/basvuru` isteği mevcut Sites kayıt servisine iletilir. Böylece her iki adresten gelen başvurular aynı D1 veritabanına yazılır. `/yonetim` mevcut yönetim panelini açar. Yönetici oturumu ve Excel indirme bu panelde çalışır. Bu kurulum için Sites yayını etkin kalmalıdır.
+
+Vercel çıktısını yerelde üretmek için:
+
+```sh
+npm ci --include=dev
+npm run build:vercel
+```
+
+## Sites ve yerel sunucu
 
 Node.js 22.13 veya üstüyle `npm ci` ve `npm run build` çalıştırın. Uygulama Vinext ve Cloudflare Workers kullanır. Kayıtlar `DB` adlı D1 bağlamında tutulur. Şema ve sıralı SQL geçişleri `db/` ve `drizzle/` dizinlerindedir.
 
