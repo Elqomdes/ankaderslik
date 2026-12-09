@@ -18,6 +18,8 @@ async function digest(value: string) {
   return hex(new Uint8Array(await crypto.subtle.digest("SHA-256", encoder.encode(value))));
 }
 function sessionToken(request: Request) {
+  const forwarded = request.headers.get("x-anka-session");
+  if (forwarded && /^[a-f0-9]{64}$/.test(forwarded)) return forwarded;
   const cookie = request.headers.get("cookie") ?? "";
   return cookie.split(";").map(s => s.trim()).find(s => s.startsWith(cookieName + "="))?.slice(cookieName.length + 1) ?? "";
 }

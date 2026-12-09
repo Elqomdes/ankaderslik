@@ -12,10 +12,6 @@
     {
       "source": "/yonetim",
       "destination": "/index.html"
-    },
-    {
-      "source": "/api/yonetim/:path*",
-      "destination": "https://anka-derslik.mabgametr.chatgpt.site/api/yonetim/:path*"
     }
   ],
   "headers": [
