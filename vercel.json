@@ -8,13 +8,34 @@
     {
       "source": "/api/basvuru",
       "destination": "https://anka-derslik.mabgametr.chatgpt.site/api/basvuru"
-    }
-  ],
-  "redirects": [
+    },
     {
       "source": "/yonetim",
-      "destination": "https://anka-derslik.mabgametr.chatgpt.site/yonetim",
-      "permanent": false
+      "destination": "/index.html"
+    },
+    {
+      "source": "/api/yonetim/:path*",
+      "destination": "https://anka-derslik.mabgametr.chatgpt.site/api/yonetim/:path*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/api/yonetim/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store, max-age=0"
+        }
+      ]
+    },
+    {
+      "source": "/yonetim",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ]
 }

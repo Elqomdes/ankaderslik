@@ -5,14 +5,14 @@ Bolu Anka Derslik bursluluk deneme sınavının öğrenci kayıt sitesi. 9, 10 v
 ## Kullanım
 
 - Öğrenciler ana sayfadan başvurur. Ad, soyad, T.C. kimlik numarası, sınıf, öğrenci telefonu ve veli telefonu zorunludur.
-- Yönetici, **Yönetim Girişi** bağlantısından ChatGPT hesabıyla oturum açar. Liste tüm başvuruları sayfalı gösterir. **Excel olarak indir** tüm kayıtları gerçek bir XLSX dosyasında verir. T.C. kimlik numarası tabloda maskelenir, yetkili Excel çıktısında tam yazılır.
+- Yönetici, **Yönetim Girişi** bağlantısından kurumsal kullanıcı adı ve şifresiyle oturum açar. Liste tüm başvuruları sayfalı gösterir. **Excel olarak indir** tüm kayıtları gerçek bir XLSX dosyasında verir. T.C. kimlik numarası tabloda maskelenir, yetkili Excel çıktısında tam yazılır.
 - Eski formdan gelen kayıtların ortak iletişim telefonu korunur. Bu kayıtlarda toplanmamış alanlar Excel'de boş görünür.
 
 ## Vercel yayını
 
 Vercel projesini bu deponun kök dizinine ve `main` dalına bağlayın. Depodaki `vercel.json` Vite derlemesini ve `dist/vercel` çıktı dizinini seçer. Bu yayına özel ortam değişkeni gerekmez.
 
-Vercel öğrenci formunu kendi alan adında sunar. Formun `POST /api/basvuru` isteği mevcut Sites kayıt servisine iletilir. Böylece her iki adresten gelen başvurular aynı D1 veritabanına yazılır. `/yonetim` mevcut yönetim panelini açar. Yönetici oturumu ve Excel indirme bu panelde çalışır. Bu kurulum için Sites yayını etkin kalmalıdır.
+Vercel öğrenci formunu kendi alan adında sunar. Formun `POST /api/basvuru` isteği mevcut Sites kayıt servisine iletilir. Böylece her iki adresten gelen başvurular aynı D1 veritabanına yazılır. `/yonetim` aynı alan adındaki kurumsal yönetim panelini açar. Yönetici oturumu ve Excel indirme bu panelde çalışır. Bu kurulum için Sites yayını etkin kalmalıdır.
 
 Vercel çıktısını yerelde üretmek için:
 
@@ -35,6 +35,6 @@ done
 npm run dev
 ```
 
-Üretimde Sites kimlik katmanı oturumu doğrular. `ANKA_ADMIN_EMAIL` çalışma zamanı ayarı yetkili yönetici hesabını belirler. Yönetim sayfası, liste ve Excel uç noktaları yetkiyi sunucuda denetler. Başka bir barındırma ortamına taşırken yalnızca güvenilen kimlik ağ geçidinden gelen kullanıcı başlıklarını kabul edecek şekilde yapılandırın.
+Yönetici parolasının tuzlanmış PBKDF2-SHA256 özeti, sunucuda gizli çalışma zamanı değişkeni olarak `ANKA_ADMIN_CREDENTIAL` içinde tutulur (16 bayt tuz ve 32 bayt özet, hex, nokta ile ayrılmış, 100.000 yineleme). Oturum sekiz saat sürer. Çıkışta oturum sunucuda iptal edilir. Liste ve Excel uç noktaları her istekte oturumu denetler.
 
 Depo uygulama kaynaklarını ve şema geçişlerini içerir. Öğrenci kayıtları D1'de, yönetici ayarı barındırma ortamındadır.

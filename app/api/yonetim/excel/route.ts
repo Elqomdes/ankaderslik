@@ -5,8 +5,8 @@ import { getDb } from "../../../../db";
 import { applications as a } from "../../../../db/schema";
 import { desc } from "drizzle-orm";
 export const dynamic = "force-dynamic";
-export async function GET() {
-  const denial = await denyNonAdmin();
+export async function GET(request: Request) {
+  const denial = await denyNonAdmin(request);
   if (denial) return denial;
   const records = await getDb().select({
     firstName: a.firstName, lastName: a.lastName, nationalId: a.nationalId, grade: a.grade,

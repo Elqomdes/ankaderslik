@@ -2,7 +2,7 @@ import { denyNonAdmin, privateHeaders } from "../../../../lib/admin";
 import { localDate, pageSize, registrationBatch, registrationCount } from "../../../../lib/admin-records";
 export const dynamic = "force-dynamic";
 export async function GET(request: Request) {
-  const denial = await denyNonAdmin();
+  const denial = await denyNonAdmin(request);
   if (denial) return denial;
   const requested = Number(new URL(request.url).searchParams.get("sayfa") || 1);
   const total = await registrationCount();
